@@ -16,7 +16,7 @@
     "test": "ava",
     "test:dev": "ava --watch"
   },
-  "repository": "git@github.com:mohammadsiyou/prettier-plugin-twin.macro.git",
+  "repository": "git+https://github.com/mohammadsiyou/prettier-plugin-twin.macro.git",
   "author": "Mohammad Ghorbani <mohammadcj003@gmail.com>",
   "license": "MIT",
   "keywords": [
